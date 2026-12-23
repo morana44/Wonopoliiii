@@ -1,0 +1,17 @@
+{
+  "name": "Wonopoli — Pass & Play",
+  "short_name": "Wonopoli",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#1e2430",
+  "theme_color": "#e76f51",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
